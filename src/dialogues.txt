@@ -1,0 +1,96 @@
+00 Première rencontre
+On ne s’est jamais croisés, si ?|Vous arrivez par la grande route ?|Vous cherchez quelqu’un ?|Il me semble avoir vu votre cheval.|J’ai cru que vous étiez le facteur.|Vous avez fait tout ce chemin seul ?|Vous connaissez un peu le coin ?|On attendait la diligence.
+Faites attention aux ornières.|Vous trouverez de l’eau près des écuries.|Le patron vous renseignera mieux que moi.|Gardez votre monnaie pour le retour.|La route du nord est mauvaise.|Le café est encore chaud.|Faites comme chez vous.|Venez donc vous mettre à l’abri.
+01 Retrouvailles
+Tiens, vous voilà !|J’espérais vous revoir.|On parlait justement de vous.|J’ai reconnu votre démarche.|Vous avez bonne mémoire, dites donc.|Je me demandais où vous étiez passé.|J’ai une chaise de libre.|Vous tombez bien.
+Il y a du nouveau depuis votre départ.|Vous avez le temps de bavarder ?|On a bien ri la dernière fois.|Comment va votre cheval ?|La prochaine tournée est pour moi.|Il faudra me raconter votre voyage.|On fera un bout de route ensemble ?|Vous avez toujours le même chapeau ?
+02 Voisinage
+On a croisé des cavaliers hier.|Il y avait du monde chez le barbier.|La poste a reçu du courrier en retard.|Les fermiers ont tenu une réunion.|Le shérif a reçu une longue lettre.|Un marchand ambulant s’est arrêté ici.|On a revu le vieux colporteur.|Les ouvriers du rail ont fait une halte.
+On parle d’une ferme à vendre.|Il paraît que le pont a cédé.|On raconte qu’un mineur a fait fortune.|Aux dernières nouvelles, le prix du blé remonte.|Les gens craignent une autre mauvaise récolte.|La dernière rumeur concerne le maire.|On dit que les loups descendent des collines.|Il paraît qu’on va ouvrir une école.
+03 Confidences
+J’ai aussi des nuits difficiles.|Il m’arrive de marcher jusqu’à l’aube.|On ne dit jamais tout à sa famille.|J’ai passé des années à me taire.|Un secret, ça pèse à la longue.|J’ai déjà eu peur de fermer les yeux.|On a tous quelque chose à se reprocher.|Je sais ce que c’est, la solitude.
+Ça restera entre nous.|Prenez le temps qu’il faudra.|Je peux rester encore un moment.|Vous avez bien fait de m’en parler.|On pourrait veiller ensemble.|Dites-moi ce qui vous réveille.|Vous avez quelqu’un à qui écrire ?|Parfois, il suffit d’une présence.
+04 Souvenir commun
+Vous rappelez-vous notre première rencontre ?|J’ai repensé au jour où vous m’avez salué.|Vous étiez de passage, la première fois.|Vous vous souvenez de notre première conversation ?|Je vous entends encore dire bonjour.|Je pensais à la première fois qu’on a parlé.|Vous aviez l’air pressé quand on s’est connus.|Vous m’avez adressé la parole avant tous les autres.
+Je croyais que vous ne reviendriez jamais.|J’étais à deux doigts de partir.|Je n’avais pas un sou en poche.|Je n’osais pas vous demander votre nom.|Vous m’aviez fait bonne impression.|Je vous prenais pour un homme de loi.|On ne m’avait pas parlé depuis des jours.|Il me semble que c’était hier.
+05 Un verre
+Un verre ? Pourquoi pas.|J’ai justement la gorge sèche.|Je veux bien trinquer.|Vous me tentez, là.|J’accepte votre invitation.|On peut bien s’accorder une pause.|Un seul verre, alors.|Ça me ferait du bien.
+Une bière me suffira.|Je préfère un café noir.|Gardez-moi la place près de la porte.|On boira à la santé des absents.|Je paierai ma part.|On pourra parler tranquillement.|Je reprends la route après.|Choisissez une table près du piano.
+06 Travail
+Vous cherchez de l’aide ?|Je sais me rendre utile.|J’ai grandi dans une ferme.|Je me débrouille avec les chevaux.|Je cherche justement un emploi.|On pourrait travailler ensemble.|J’ai fait un peu de tout.|J’ai déjà travaillé pour des voyageurs.
+Je peux examiner la clôture.|Il faut vérifier les abreuvoirs.|On pourrait commencer par les écuries.|J’aimerais savoir combien ça rapporte.|Donnez-moi une heure et un lieu.|Vous pouvez compter sur ma parole.|Je connais un éleveur qui embauche.|Il faudra finir avant la nuit.
+07 Pardon
+Je vous ai entendu.|Ça m’a fait mal, vous savez.|Il m’a fallu du temps pour digérer ça.|J’ai repensé à ce qui s’est passé.|J’ai encore du mal à vous croire.|Vous avez mis du temps à revenir.|Je me souviens de chaque mot.|Ça ne s’oublie pas facilement.
+J’accepte vos excuses.|Tenez votre prochaine promesse.|Laissez-moi encore un peu de temps.|On peut recommencer doucement.|Il faudra me le prouver.|Je préfère qu’on en reste là pour ce soir.|Revenez me voir demain.|Merci de l’avoir dit en face.
+08 Condoléances
+Merci d’être venu.|Je n’ai toujours pas trouvé les mots.|J’ai rangé les affaires ce matin.|Je fais bonne figure devant les voisins.|J’ai laissé la chambre en l’état.|La maison paraît bien grande.|On a reçu vos condoléances.|Les premières nuits sont les pires.
+Ça aide de voir un visage connu.|On va laisser la lampe allumée.|Je préfère rester ici un moment.|Les voisins ont apporté du pain.|On parlera du reste demain.|Je voudrais me souvenir des bons jours.|Vous pouvez rester si vous voulez.|Je ne sais pas comment annoncer ça aux autres.
+09 Chez soi
+J’ai un petit coin à moi.|Je rentre toujours par le même chemin.|Je tiens beaucoup à ma maison.|Je préfère dormir sous mon toit.|J’aime bien rentrer avant la nuit.|Ma famille habite les environs.|J’ai vécu longtemps dans une seule pièce.|J’ai gardé la maison de mes parents.
+La porte grince dès qu’il pleut.|J’y ai planté un pommier.|Les fenêtres donnent sur la route.|J’ai refait le toit tout seul.|Il y a un vieux piano contre le mur.|La table est encore celle de mon père.|Je garde une couverture pour les invités.|Le matin, les oiseaux me réveillent.
+10 Disparition
+On attend encore des nouvelles.|Une personne manque à l’appel.|Le shérif a pris la description.|On a fait le tour des pensionnats.|Personne ne sait quoi penser.|Un avis circule en ville.|La famille est venue poser des questions.|On a cherché toute la matinée.
+La chambre est restée en l’état.|Les affaires sont encore là.|La paie attend toujours au comptoir.|Personne n’a vu de bagages.|Le courrier s’accumule.|On espère une réponse demain.|Vous devriez en parler aux voisins.|Même le facteur s’inquiète.
+11 Dernière trace
+Un garçon d’écurie a donné une piste.|Quelqu’un croit se souvenir d’un détail.|Une voisine a changé de version.|Le cocher a raconté quelque chose.|Les recherches vont reprendre.|Un ouvrier a reconnu la description.|On a retrouvé une piste dans les environs.|Un cavalier est venu faire une déclaration.
+Le shérif veut vérifier lui-même.|J’irai voir de mes propres yeux.|Je ne sais pas si c’est vrai.|Suivez le repère du carnet.|On y retournera ensemble si vous voulez.|Vous reconnaîtriez les lieux ?|Je vous retrouverai ici au retour.|Revenez nous dire ce que vous apprenez.
+12 Contradiction
+Ce n’est pas ce que vous m’avez dit.|Il y a quelque chose qui cloche.|J’ai comparé les deux récits.|Vous avez changé un détail.|Le shérif a relevé la même contradiction.|Je suis retourné poser des questions.|On nous a raconté deux histoires différentes.|Votre version ne tient plus.
+Pourquoi m’avoir menti ?|Je ne peux plus vous croire sur parole.|Je vais prévenir les autres.|Je préfère que vous partiez.|Je croyais pouvoir compter sur vous.|Les gens doivent apprendre la vérité.|Je veux une explication.|Vous saviez depuis le début ?
+13 Aveu et vérité
+Je crois que je comprends maintenant.|C’était donc ça, votre secret.|Tout devient plus clair.|Vous avez bien fait de revenir.|J’avais peur de ce que vous alliez dire.|C’est difficile à entendre.|J’espérais encore une autre réponse.|On attendait enfin la vérité.
+Je vais m’asseoir un instant.|Il faut prévenir la famille.|Il me faudra du temps.|Je crains la réaction des autres.|Je voudrais qu’on me laisse un peu de silence.|Est-ce que quelqu’un d’autre le sait ?|Je ne pourrai pas garder ça pour moi.|Vous auriez dû parler plus tôt.
+14 Témoin effrayé
+Restez là !|Ne faites pas un pas de plus !|J’ai tout vu !|Qu’est-ce que vous avez fait ?|Je reconnais ce que j’ai vu !|Je n’arrive plus à respirer !|Bon Dieu, c’est un cauchemar !|J’ai les mains qui tremblent !
+J’appelle à l’aide !|Je veux rentrer chez moi !|Laissez-moi passer !|J’en parlerai au shérif !|Ne me touchez pas !|Reculez, je vous en prie !|Dites-moi que j’ai mal vu !|Il faut que quelqu’un vienne !
+15 Déposition
+On m’a demandé de témoigner.|J’ai raconté ce dont je me souviens.|Le greffier a tout mis par écrit.|Le shérif a pris son temps.|J’ai passé des heures au bureau.|Ils ont relu ma déposition.|Il a fallu reprendre depuis le début.|Ils m’ont posé trois fois la même question.
+Il voulait connaître l’heure exacte.|Je ne pouvais pas deviner le reste.|On m’a demandé de revenir.|Je ne sais pas ce qu’ils vont en faire.|Les autres témoins attendent encore.|Ils ont insisté sur la tenue.|J’ai dit la vérité, autant que possible.|Je veux en finir avec cette histoire.
+16 Un proche
+J’ai sorti deux assiettes par habitude.|Les draps ont encore la même odeur.|Une lettre est arrivée à la maison.|J’ai retrouvé une photo dans le buffet.|Je n’ose plus ouvrir la chambre.|Je guette les pas sur le perron.|Hier, le chien a couru vers la grille.|On a gardé une place à table.
+Je n’en dors plus.|Vous savez ce que ça fait, d’attendre ?|Je sursaute chaque fois qu’on frappe.|Dites-moi si vous apprenez quelque chose.|Les voisins essaient de me rassurer.|J’ai laissé la clé sous la marche.|J’ai promis de continuer à chercher.|Vous pourriez m’aider à retrouver sa trace ?
+17 Un collègue
+On devait réparer la roue ensemble.|On se retrouvait pour travailler à l’aube.|On avait une livraison à faire.|On se relayait pour garder les chevaux.|On partageait le même établi.|On était de corvée le dimanche.|On passait des heures à trier des caisses.|On prenait la route deux fois par semaine.
+Maintenant, je me débrouille seul.|Les outils sont encore dans la remise.|Le patron a demandé des nouvelles.|Personne ne veut prendre la place.|J’ai gardé la dernière enveloppe de paie.|Le contremaître pense à un accident.|Vous comprenez pourquoi ça m’inquiète ?|On avait même prévu d’acheter un chariot.
+18 La gazette
+J’ai lu la dernière édition.|Le journal passe de main en main.|On m’a lu l’article à voix haute.|Le marchand de journaux a tout vendu.|On a accroché la page au mur.|Le journal est arrivé avec le courrier.|Le patron a sorti son exemplaire.|Le facteur m’a montré le gros titre.
+Le nom est imprimé en toutes lettres.|Le shérif aura des comptes à rendre.|C’est devenu le seul sujet de conversation.|On n’y apprend rien de vraiment sûr.|Les familles demandent des réponses.|Le rédacteur cherche d’autres témoins.|La ville entière va le savoir.|J’aimerais entendre l’autre version.
+19 Musique au saloon
+Vous connaissez cet air ?|Écoutez les trois premières notes.|On jouait ça aux mariages.|Je peux vous fredonner quelque chose.|C’était la chanson de ma mère.|Je la connais depuis l’enfance, cette mélodie.|J’ai appris cet air sur la route.|Ça fait des années que je chante ça.
+Je n’ai jamais su le dernier couplet.|Le piano sonne mieux le soir.|Je la chante quand j’ai le mal du pays.|Elle parle d’une lumière à la fenêtre.|Un cheminot m’a appris une autre fin.|On en oublie les paroles, jamais la musique.|Il faut la jouer tout doucement.|Vous me direz si ça vous rappelle quelqu’un.
+20 Au camp
+Il fait bon près du feu.|J’aime bien le bruit des braises.|Il reste un peu de café.|Les chevaux sont tranquilles ce soir.|J’ai connu des nuits plus froides.|On pourrait rester ici un moment.|La fumée chasse les moustiques.|On voit bien les étoiles d’ici.
+Racontez-moi un souvenir heureux.|Je prendrai le premier tour de garde.|Vous entendez les coyotes ?|On a tout le temps de parler.|La route attendra demain.|J’espère que le bois tiendra.|J’ai une histoire qui devrait vous plaire.|Reposez-vous un peu.
+21 Pêche
+J’ai pris une belle truite, un jour.|Je tiens ma patience de mon père.|J’aime bien pêcher dans le silence.|On oublie tout au bord de l’eau.|Je pourrais rester des heures sur la berge.|La pêche me manque depuis cet hiver.|C’est le seul endroit où je réfléchis bien.|Je préfère les petites rivières.
+On devrait y aller à l’aube.|Je connais un coin tranquille.|Vous avez une canne ?|Le poisson se cache sous les branches.|Regardez les cercles à la surface.|On demandera conseil au vieux pêcheur.|J’apporterai le café.|Ce serait un bon moyen de se changer les idées.
+22 Chasse
+J’ai vu passer deux cerfs.|Les bois sont pleins de vie.|Les lapins sont de retour.|Il y avait des traces près du chemin.|Les oiseaux se sont envolés d’un coup.|J’ai entendu un renard cette nuit.|Un trappeur m’a indiqué un sentier.|J’ai croisé une biche près de la rivière.
+Je préfère marcher avant la chaleur.|On peut suivre la piste ensemble.|Vous reconnaissez les empreintes ?|J’ai promis de rentrer avant le soir.|On va prendre notre temps.|Restons à portée de voix.|Je me méfie des ours.|Il faudra penser à nourrir les chevaux.
+23 Chevauchée
+J’ai passé ma jeunesse à cheval.|Je préfère les longs trajets.|Mon père élevait des chevaux.|J’ai appris à monter sans selle.|J’aime le bruit des sabots dans la terre.|Une bonne selle vaut son prix.|On fait plus de chemin à deux.|J’ai déjà traversé ces collines à cheval.
+On pourrait partir demain.|Gardons un rythme tranquille.|On fera une pause près de l’eau.|Je vous laisse choisir la route.|Surveillez les pierres dans la descente.|Les chevaux sentent venir l’orage.|J’espère que la route est dégagée.|Ne me laissez pas trop loin derrière.
+24 Cartes
+Vous jouez souvent aux cartes ?|J’ai appris le poker dans un train.|Je joue surtout pour la compagnie.|Je ne suis pas un grand joueur.|Je préfère les parties entre amis.|Vous avez une bonne tête de joueur.|Je connais un tour avec quatre as.|Ma dernière partie a duré toute la nuit.
+Je préfère les petites mises.|La prochaine fois, c’est vous qui donnez.|On pourrait se retrouver au saloon.|J’ai promis de ne plus jouer mon salaire.|Je lis mieux les visages que les cartes.|Une seule main peut tout changer.|J’ai toujours une pièce porte-bonheur.|Vous m’apprendrez votre façon de jouer ?
+25 Ferme
+La ferme réclame du travail.|On vient de rentrer le foin.|Les veaux ont bien grandi.|La grange a besoin d’un coup de peinture.|Les poules passent sous la barrière.|On attend de la pluie pour les champs.|J’ai des voisins qui élèvent des moutons.|Les semailles ont pris du retard.
+Je peux vous présenter aux gens du coin.|Il y a toujours quelque chose à faire.|Un peu d’aide serait la bienvenue.|On se retrouve près de la clôture ?|Ce sera plus calme après la récolte.|Vous avez déjà travaillé la terre ?|Vous verrez, l’endroit est joli.|Prévoyez des bottes solides.
+26 Veille
+J’ai entendu quelque chose derrière la tente.|On dirait que quelqu’un rôde.|La nuit est bien silencieuse.|Le feu a baissé d’un coup.|Les chevaux ont dressé les oreilles.|J’ai cru entendre parler dans le noir.|Je n’ai pas fermé l’œil.|Je me suis réveillé au milieu d’un rêve.
+Je vais rester près des braises.|Ça doit être le vent.|Vous pouvez dormir, je veille.|On devrait se rapprocher du feu.|J’aimerais bien voir le jour se lever.|Parlez-moi de quelque chose, n’importe quoi.|J’ai du mal à chasser ces idées.|Je vous réveillerai si ça recommence.
+27 Malade
+Je n’arrive plus à tenir debout.|Je n’ai pas mangé depuis hier.|J’ai la bouche tellement sèche.|Personne ne s’arrête plus dans cette rue.|Je ne sais même plus quel jour on est.|Le soleil me fait mal aux yeux.|J’ai froid malgré la chaleur.|Je reprends à peine mon souffle.
+Vous avez de l’eau ?|Aidez-moi à rester éveillé.|J’ai juste besoin d’une gorgée.|Ne me laissez pas ici.|Le médecin a trop de monde à voir.|Je voudrais rentrer à la maison.|Dites aux autres que je suis ici.|Je vous en prie, attendez un peu.
+28 Soupçons
+Les gens se taisent quand vous entrez.|Vous avez vu leurs regards ?|Votre nom revient souvent ces temps-ci.|Quelqu’un posait des questions sur vous.|Les habitués vous regardent de travers.|Un homme a voulu savoir où vous dormiez.|On m’a demandé si je vous connaissais.|Je sens que vous avez des ennuis.
+Vous devriez leur parler.|Je ne veux pas d’histoires.|J’aimerais savoir pourquoi.|Les rumeurs voyagent vite.|Vous pouvez encore vous expliquer.|Je préfère ne pas prendre parti.|J’espère que tout ça est faux.|Ne me demandez pas de mentir.
+29 Recueillement
+J’ai allumé une bougie.|Je suis resté un instant devant la tombe.|Les cloches ont sonné trop tôt.|J’ai pensé à ceux qui restent.|Le silence de l’église me fait du bien.|J’ai appris une prière pour les voyageurs.|J’ai laissé des fleurs près de la grille.|On a lu quelques mots à la veillée.
+Ça me donne un peu de paix.|Vous voulez qu’on se recueille ensemble ?|Je voudrais qu’on se souvienne des bons moments.|Les familles auront besoin de nous.|On peut rester ici sans rien dire.|Je reviendrai la semaine prochaine.|Je crois qu’on peut encore demander pardon.|On ne devrait jamais oublier les absents.
+30 Légende
+Le cocher tient ça d’un voyageur.|Un trappeur l’a juré devant tout le saloon.|On raconte une drôle d’histoire près des feux.|Les cheminots en parlent à voix basse.|Le patron refuse d’en parler après minuit.|Chaque village raconte ça à sa manière.|Un marchand m’a raconté la même chose.|J’ai entendu ça dans trois villes différentes.
+Un inconnu demanderait une place à table.|On entendrait des pas quand la route est vide.|Une lampe brûlerait dans une maison murée.|Les chevaux refuseraient de passer le pont.|On retrouverait des manteaux sans personne dedans.|Une voix appellerait les voyageurs par leur nom.|Le dernier train ramènerait les disparus.|On entendrait chanter sous les planches.
+31 Peur et éloignement
+J’ai peur de vous depuis cette nuit.|Je ne reconnais plus la personne que j’ai connue.|Vous avez changé, et ça me fait peur.|Je repense sans cesse à ce que j’ai vu.|Je ne sais plus à qui me fier.|Vous n’avez plus le même regard.|Je n’oublierai jamais ce silence.|Je croyais pouvoir voyager avec vous.
+Je vais rentrer seul.|Je ne veux plus faire route avec vous.|Ne venez pas me chercher.|Laissez-moi partir.|J’ai besoin de temps.|On ferait mieux de se séparer ici.|Je préfère ne plus vous voir.|J’ai dit aux autres de ne pas m’attendre.
