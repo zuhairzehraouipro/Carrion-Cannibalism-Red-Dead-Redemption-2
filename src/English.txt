@@ -1,0 +1,96 @@
+00 First meeting
+We haven't met, have we?|Did you take the high road in?|Looking for somebody?|Reckon I've seen that horse before.|I took you for the mailman.|Come all that way alone?|Know your way around here?|We were waiting on the stage.
+Mind those wagon ruts.|There's water by the stables.|The boss can tell you more than I can.|Save your change for the ride back.|The north road's in a sorry state.|Coffee's still hot.|Make yourself at home.|Come on in out of the weather.
+01 Meeting again
+Well, there you are!|I was hoping I'd see you again.|We were just talking about you.|I'd know that walk anywhere.|You've got a fine memory.|Wondered where you'd gotten to.|I've got a chair to spare.|You're just in time.
+A lot's happened since you left.|Got time for a little talk?|We had quite a laugh last time.|How's that horse of yours?|Next round's on me.|You'll have to tell me about your trip.|Care to ride a ways together?|Still wearing that same old hat?
+02 Neighbors
+We passed some riders yesterday.|Quite a crowd at the barber's.|The mail came in late.|The farmers held a meeting.|The sheriff got a mighty long letter.|A traveling salesman stopped here.|Old peddler came by again.|The rail crew stopped for a spell.
+There's talk of a farm for sale.|Word is the bridge gave way.|They say a miner struck it rich.|Last I heard, wheat was going up.|Folks are scared of another bad harvest.|Latest gossip's about the mayor.|Wolves are coming down from the hills, they say.|Hear they're opening a school.
+03 Secrets
+I have hard nights too.|Sometimes I walk till dawn.|You can't tell your family everything.|I kept quiet for years.|A secret gets heavy after a while.|I've been scared to close my eyes before.|We've all got regrets.|I know what it's like to be alone.
+This stays between us.|Take all the time you need.|I can stay a little longer.|I'm glad you told me.|We could sit up together.|Tell me what wakes you up.|Is there someone you can write to?|Sometimes all you need is company.
+04 A memory
+Remember the day we met?|I was thinking about the day you said hello.|You were just passing through that first time.|Remember our first talk?|I can still hear you saying hello.|I was thinking back to our first conversation.|You seemed in a hurry when we met.|You were the first one to speak to me.
+Never thought you'd come back.|I was about to leave myself.|I didn't have a cent to my name.|I was afraid to ask your name.|I took a liking to you.|I took you for a lawman.|Nobody had spoken to me in days.|Feels like yesterday.
+05 Drinks
+A drink? Why not?|My throat's about dry.|I'll drink to that.|Now you're tempting me.|I'll take you up on that.|We could use a break.|Just the one, then.|That'd do me good.
+A beer will do me fine.|I'd rather have black coffee.|Save me a seat by the door.|We'll drink to the ones who aren't here.|I'll pay my share.|We can talk in peace.|I've got to hit the road after.|Pick a table near the piano.
+06 Work
+Need a hand?|I can make myself useful.|I grew up on a farm.|I'm handy with horses.|I happen to be looking for work.|We could work together.|I've done a bit of everything.|I've worked for travelers before.
+I can take a look at the fence.|Those troughs need checking.|We could start with the stables.|I'd like to know what it pays.|Name a time and a place.|You've got my word.|I know a rancher who's hiring.|We'll need to finish before dark.
+07 Forgiveness
+I heard you.|That hurt, you know.|Took me a while to swallow that.|I've thought about what happened.|I'm still having trouble believing you.|You took your time coming back.|I remember every word.|That's a hard thing to forget.
+I accept your apology.|Keep your next promise.|Give me a little more time.|We can make a slow start.|You'll have to prove it to me.|Let's leave it there for tonight.|Come see me tomorrow.|Thank you for saying it to my face.
+08 Condolences
+Thank you for coming.|I still can't find the words.|I put the clothes away this morning.|I put on a brave face for the neighbors.|I left the room just as it was.|The house feels mighty big.|We got your note of sympathy.|The first few nights are the worst.
+It helps to see a familiar face.|We'll leave the lamp burning.|I'd like to stay here a while.|The neighbors brought bread.|We'll talk about the rest tomorrow.|I'd like to remember the good days.|You're welcome to stay.|I don't know how to tell the others.
+09 Home
+I've got a little place of my own.|I always take the same road home.|That house means a lot to me.|I prefer sleeping under my own roof.|I like getting home before dark.|My people live close by.|I lived in one room for years.|I kept my folks' old house.
+The door creaks when it rains.|I planted an apple tree there.|The windows face the road.|I did the roof all by myself.|There's an old piano against the wall.|We still use my father's table.|I keep a blanket for guests.|The birds wake me up in the morning.
+10 Missing
+We're still waiting for news.|Somebody's missing.|The sheriff took down a description.|We checked the boarding houses.|Nobody knows what to think.|There's a notice going around town.|The family came by asking questions.|We searched all morning.
+Nobody's touched the room.|All their things are still there.|Their pay's still waiting at the counter.|Nobody saw any luggage.|The mail's piling up.|We're hoping for an answer tomorrow.|You should ask the neighbors.|Even the mailman's worried.
+11 Last trace
+A stable boy gave us a lead.|Somebody thinks they remember something.|A neighbor changed her story.|The coachman had something to tell us.|The search is starting up again.|A laborer recognized the description.|We picked up a trail close by.|A rider came in to make a statement.
+The sheriff wants to see for himself.|I'll go see with my own eyes.|I don't know if it's true.|Follow the mark in your journal.|We can go back together if you like.|Would you know the place again?|I'll meet you here when you get back.|Come tell us what you find.
+12 Contradiction
+That isn't what you told me.|Something's wrong here.|I put the two accounts side by side.|You changed one little detail.|The sheriff caught the same mistake.|I went back and asked around.|We've heard two different stories.|Your story doesn't hold up.
+Why did you lie to me?|I can't take your word for it anymore.|I'm going to warn the others.|I'd rather you left.|I thought I could count on you.|People need to know the truth.|I want an explanation.|Did you know all along?
+13 Truth
+I think I understand now.|So that was your secret.|It's starting to make sense.|You did right coming back.|I was afraid of what you'd say.|That's hard to hear.|I was still hoping for a different answer.|We've been waiting for the truth.
+I need to sit down.|We have to tell the family.|I'll need some time.|I'm afraid of how the others will take it.|I'd like a little quiet.|Does anybody else know?|I can't keep this to myself.|You should've spoken sooner.
+14 Witness
+Stay right there!|Don't come any closer!|I saw everything!|What have you done?|I know what I saw!|I can't breathe!|Good Lord, this is a nightmare!|My hands won't stop shaking!
+I'm calling for help!|I want to go home!|Let me through!|I'm telling the sheriff!|Don't touch me!|Please, stand back!|Tell me my eyes fooled me!|Someone come quick!
+15 Statement
+They asked me to testify.|I told them what I remembered.|The clerk wrote it all down.|The sheriff took his time.|I spent hours in that office.|They read my statement back to me.|I had to start from the beginning.|They asked me the same question three times.
+He wanted the exact time.|I couldn't guess the rest.|They asked me to come back.|I don't know what they'll do with it.|The other witnesses are still waiting.|They kept asking about the clothes.|I told the truth as best I could.|I want this over with.
+16 Family
+I put out two plates out of habit.|The sheets still smell the same.|A letter came to the house.|I found a photograph in the cupboard.|I can't bring myself to open that bedroom.|I listen for footsteps on the porch.|Yesterday the dog ran to the gate.|We saved a seat at the table.
+I can't sleep anymore.|Do you know what it's like to wait?|I jump every time somebody knocks.|Tell me if you hear anything.|The neighbors try to cheer me up.|I left the key under the step.|I promised I'd keep looking.|Could you help me pick up the trail?
+17 Coworker
+We were going to fix the wheel together.|We used to meet at daybreak for work.|We had a delivery to make.|We took turns watching the horses.|We shared a workbench.|We drew Sunday duty.|We spent hours sorting crates.|We took that road twice a week.
+Now I'm on my own.|The tools are still in the shed.|The boss asked for news.|Nobody wants the job.|I kept the last pay envelope.|The foreman thinks it was an accident.|See why I'm worried?|We even had plans to buy a wagon.
+18 Gazette
+I read the latest edition.|That paper's going from hand to hand.|Somebody read the article aloud to me.|The newsboy sold every copy.|They pinned the page to the wall.|The paper came with the mail.|The boss took out his copy.|The mailman showed me the headline.
+They printed the full name.|The sheriff's got some explaining to do.|It's all anybody talks about.|There's precious little in it we know for sure.|The families want answers.|The editor's looking for more witnesses.|The whole town will know.|I'd like to hear the other side.
+19 A tune
+Know that tune?|Listen to the first three notes.|They used to play this at weddings.|I can hum you something.|That was my mother's song.|I've known that melody since I was little.|I picked up that tune on the road.|I've been singing it for years.
+I never did learn the last verse.|The piano sounds better at night.|I sing it when I'm homesick.|It's about a light in the window.|A rail worker taught me a different ending.|You forget the words but the tune stays with you.|You have to play it real soft.|Tell me if it reminds you of someone.
+20 Camp
+Feels good by the fire.|I like the sound of the coals.|There's a little coffee left.|The horses are quiet tonight.|I've known colder nights.|We could stay here a while.|The smoke keeps the mosquitoes off.|You can see the stars clear from here.
+Tell me a happy memory.|I'll take first watch.|Hear those coyotes?|We've got time to talk.|The road can wait till tomorrow.|I hope the wood lasts.|I've got a story you might like.|Get some rest.
+21 Fishing
+Caught a fine trout once.|I got my patience from my father.|I like to fish in silence.|You forget everything down by the water.|I could sit on the bank for hours.|I've missed fishing since last winter.|It's the one place I can think straight.|I prefer little rivers.
+We ought to go at dawn.|I know a quiet spot.|Got a rod?|Fish hide under those branches.|See the rings on the water?|We'll ask the old fisherman for advice.|I'll bring the coffee.|Might take our minds off things.
+22 Hunting
+Saw two deer go by.|The woods are full of life.|The rabbits are back.|There were tracks by the road.|All the birds took off at once.|Heard a fox last night.|A trapper showed me a trail.|I passed a doe by the river.
+I like to walk before it gets hot.|We can follow the trail together.|Do you know those tracks?|I promised to be back before dark.|We'll take our time.|Let's stay within earshot.|I'm wary of bears.|We'll have to remember to feed the horses.
+23 Riding
+I spent my youth on horseback.|I prefer long rides.|My father raised horses.|I learned to ride bareback.|I love the sound of hooves on dirt.|A good saddle's worth the money.|Two riders can cover a lot of ground.|I've ridden these hills before.
+We could leave tomorrow.|Let's keep an easy pace.|We'll rest by the water.|I'll let you pick the road.|Watch those rocks on the way down.|The horses can feel a storm coming.|I hope the road's clear.|Don't leave me too far behind.
+24 Cards
+Play cards often?|I learned poker on a train.|I mostly play for the company.|I'm no great card player.|I prefer a game among friends.|You've got a good poker face.|I know a trick with four aces.|My last game went all night.
+I prefer small stakes.|You deal next time.|We could meet at the saloon.|I promised I'd quit gambling my wages.|I read faces better than cards.|One hand can change everything.|I always carry a lucky coin.|Will you teach me how you play?
+25 Farm
+The farm needs work.|We just brought in the hay.|The calves have grown big.|The barn needs a coat of paint.|Hens keep slipping under the gate.|We're waiting on rain for the fields.|My neighbors raise sheep.|We're behind on the planting.
+I can introduce you to the folks there.|There's always something to do.|We could use a little help.|Meet you by the fence?|It'll be quieter after harvest.|Ever worked the land?|It's a pretty place, you'll see.|Bring a good pair of boots.
+26 Night watch
+I heard something behind the tent.|Sounds like somebody's prowling around.|It's awful quiet tonight.|The fire died down all at once.|The horses pricked up their ears.|I thought I heard talking in the dark.|I haven't slept a wink.|I woke in the middle of a dream.
+I'll stay by the coals.|Must be the wind.|You sleep, I'll keep watch.|Let's move closer to the fire.|I'd sure like to see the sun come up.|Talk to me about something, anything.|I can't shake these thoughts.|I'll wake you if it happens again.
+27 Illness
+I can barely stand.|I haven't eaten since yesterday.|My mouth's so dry.|Nobody stops on this street anymore.|I don't even know what day it is.|The sun hurts my eyes.|I'm cold in all this heat.|I can hardly catch my breath.
+Have you got water?|Help me stay awake.|All I need is a sip.|Don't leave me here.|The doctor's got too many people to see.|I'd like to go home.|Tell the others I'm here.|Please, wait a little.
+28 Suspicion
+People go quiet when you walk in.|Did you see the way they looked at you?|Your name comes up a lot lately.|Somebody was asking about you.|The regulars are giving you dirty looks.|A man wanted to know where you sleep.|I was asked if I knew you.|I get the feeling you're in trouble.
+You should talk to them.|I don't want trouble.|I'd like to know why.|Rumors travel fast.|You can still explain yourself.|I'd rather stay out of it.|I hope none of it's true.|Don't ask me to lie.
+29 Remembrance
+I lit a candle.|I stood by the grave for a spell.|The bells rang too soon.|I thought about the ones left behind.|The quiet in church does me good.|I learned a prayer for travelers.|I left flowers by the gate.|We read a few words at the wake.
+It brings me some peace.|Would you sit a while with me?|I'd like us to remember the good times.|The families will need us.|We can stay here without saying a word.|I'll come back next week.|I believe we can still ask forgiveness.|We ought to remember the ones we've lost.
+30 Legend
+The coachman heard it from a traveler.|A trapper swore to it in front of the whole saloon.|They tell a strange story around the fire.|Rail workers speak of it in whispers.|The boss won't talk about it after midnight.|Every town tells it a little differently.|A merchant told me the same thing.|I've heard it in three different towns.
+They say a stranger asks for a seat at the table.|Folks hear steps on an empty road.|A lamp burns in a boarded-up house.|Horses won't cross the bridge.|They keep finding coats with nobody in them.|A voice calls travelers by name.|The last train brings back the missing.|People hear singing under the floorboards.
+31 Fear
+I've been scared of you since that night.|You're a stranger to me now.|You've changed and it scares me.|I keep thinking about what I saw.|I don't know who to trust anymore.|Your eyes look different.|I'll never forget that silence.|I thought I could travel with you.
+I'm going home alone.|I won't ride with you again.|Don't come looking for me.|Let me go.|I need time.|We'd best part ways here.|I'd rather not see you again.|I told the others not to wait for me.
